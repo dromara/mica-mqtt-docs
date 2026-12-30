@@ -1,4 +1,5 @@
 ### IntelliJ IDEA ###
+.openidea
 !.idea/icon.png
 .idea
 out/
